@@ -13,7 +13,11 @@ The in-situ DOC concentrations and water conductivities used in this study are a
 
 The compiled DOC concentrations obtained through meta-analyses are available in the Figshare repository:
 
-[https://doi.org/10.6084/m9.figshare.35324380](https://doi.org/10.6084/m9.figshare.35324380)
+[https://doi.org/10.6084/m9.figshare.35324380
+        
+        ](https://doi.org/10.6084/m9.figshare.35324380
+        
+        )
 
 ## Satellite Data
 
@@ -25,16 +29,22 @@ The time-series satellite reflectance data for **TM/Landsat-5**, **ETM+/Landsat-
 
 The Landsat-derived DOC concentrations and storage for global lakes during **1984–2025** are deposited in the Figshare repository:
 
-[https://doi.org/10.6084/m9.figshare.35324380](https://doi.org/10.6084/m9.figshare.35324380)
+[https://doi.org/10.6084/m9.figshare.35324380
+        
+        ](https://doi.org/10.6084/m9.figshare.35324380
+        
+        )
 
 The projected lake-based annual mean DOC concentrations for **2025–2100** are also deposited in the same Figshare repository:
 
-[https://doi.org/10.6084/m9.figshare.35324380](https://doi.org/10.6084/m9.figshare.35324380)
+[https://doi.org/10.6084/m9.figshare.35324380
+        
+        ](https://doi.org/10.6084/m9.figshare.35324380
+        
+        )
 
 ## Source Code
 
 The source code for remotely deriving lake DOC concentrations from Landsat reflectance is available in Google Earth Engine:
 
 [https://code.earthengine.google.com/54228b3a3282890ca60daf8af8c9b5d1](https://code.earthengine.google.com/54228b3a3282890ca60daf8af8c9b5d1)
-
-> 注：原文中 `Landat-9` 已按常见拼写修正为 `Landsat-9`；其余内容未作实质修改。
